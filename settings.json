@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "chalol78"
+      "password": "Kaiza1sC00l"
     },
     "anti-afk": {
       "enabled": true,
@@ -31,9 +31,8 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+        "I'm a afk bot, don't hit me",
+        "make a team!",
       ]
     },
     "chat-log": true,
